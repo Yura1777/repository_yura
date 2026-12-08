@@ -1,0 +1,4 @@
+User #1: Bohdan (Bohdan@itcollege.lviv.ua), letters: 6
+User #2: Marta (Marta@itcollege.lviv.ua), letters: 5
+User #4: Anonymous (Anonymous@itcollege.lviv.ua), letters: 9
+User #5: Yurii (Yurii@itcollege.lviv.ua), letters: 5
